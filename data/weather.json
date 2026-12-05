@@ -1,19 +1,12 @@
 {
-  "fetchedAt": "2026-12-04T20:54:15.584Z",
+  "fetchedAt": "2026-12-05T07:53:08.138Z",
   "current": {
-    "temperature": 23,
-    "humidity": 86,
+    "temperature": 26,
+    "humidity": 84,
     "warnings": [],
-    "hkoUpdateTime": "2026-12-05T04:02:00+08:00"
+    "hkoUpdateTime": "2026-12-05T15:02:00+08:00"
   },
   "forecast": [
-    {
-      "date": "20261205",
-      "weekday": "星期六",
-      "description": "大致多雲，初時有一兩陣雨。下午短暫時間有陽光。晚上沿岸有薄霧。",
-      "maxTemperature": 27,
-      "minTemperature": 23
-    },
     {
       "date": "20261206",
       "weekday": "星期日",
@@ -46,29 +39,36 @@
       "date": "20261210",
       "weekday": "星期四",
       "description": "多雲，有幾陣雨。天氣稍涼。",
-      "maxTemperature": 22,
+      "maxTemperature": 21,
       "minTemperature": 18
     },
     {
       "date": "20261211",
       "weekday": "星期五",
-      "description": "大致多雲，有幾陣雨。天氣清涼。",
-      "maxTemperature": 21,
+      "description": "多雲，有幾陣雨。天氣清涼。",
+      "maxTemperature": 20,
       "minTemperature": 17
     },
     {
       "date": "20261212",
       "weekday": "星期六",
-      "description": "大致多雲，日間短暫時間有陽光。早上稍涼。",
+      "description": "大致多雲。早上稍涼。日間短暫時間有陽光。",
       "maxTemperature": 22,
       "minTemperature": 18
     },
     {
       "date": "20261213",
       "weekday": "星期日",
-      "description": "大致多雲。",
+      "description": "大致多雲，有一兩陣雨。",
       "maxTemperature": 24,
-      "minTemperature": 20
+      "minTemperature": 19
+    },
+    {
+      "date": "20261214",
+      "weekday": "星期一",
+      "description": "大致多雲，初時有一兩陣雨。日間部分時間天色明朗。晚上轉涼。",
+      "maxTemperature": 21,
+      "minTemperature": 17
     }
   ]
 }
