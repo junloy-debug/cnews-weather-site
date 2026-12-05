@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-05T07:53:08.138Z",
+  "fetchedAt": "2026-12-05T20:33:43.833Z",
   "current": {
-    "temperature": 26,
-    "humidity": 84,
+    "temperature": 25,
+    "humidity": 92,
     "warnings": [],
-    "hkoUpdateTime": "2026-12-05T15:02:00+08:00"
+    "hkoUpdateTime": "2026-12-06T04:02:00+08:00"
   },
   "forecast": [
     {
       "date": "20261206",
       "weekday": "星期日",
-      "description": "部分時間有陽光。早上沿岸有薄霧。日間炎熱。",
+      "description": "部分時間有陽光。早上部分地區有霧。日間炎熱。",
       "maxTemperature": 28,
       "minTemperature": 24
     },
