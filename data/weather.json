@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-06T07:39:32.676Z",
+  "fetchedAt": "2026-12-06T20:35:44.262Z",
   "current": {
-    "temperature": 27,
-    "humidity": 81,
+    "temperature": 26,
+    "humidity": 89,
     "warnings": [],
-    "hkoUpdateTime": "2026-12-06T15:02:00+08:00"
+    "hkoUpdateTime": "2026-12-07T04:02:00+08:00"
   },
   "forecast": [
     {
@@ -47,7 +47,7 @@
       "weekday": "星期六",
       "description": "大致多雲，早上稍涼及有一兩陣雨。日間部分時間天色明朗。",
       "maxTemperature": 22,
-      "minTemperature": 17
+      "minTemperature": 18
     },
     {
       "date": "20261213",
