@@ -1,74 +1,74 @@
 {
-  "fetchedAt": "2026-12-06T20:35:44.262Z",
+  "fetchedAt": "2026-12-07T08:20:52.192Z",
   "current": {
     "temperature": 26,
-    "humidity": 89,
+    "humidity": 93,
     "warnings": [],
-    "hkoUpdateTime": "2026-12-07T04:02:00+08:00"
+    "hkoUpdateTime": "2026-12-07T16:02:00+08:00"
   },
   "forecast": [
     {
-      "date": "20261207",
-      "weekday": "星期一",
-      "description": "短暫時間有陽光，有一兩陣驟雨。早晚部分地區能見度較低，日間炎熱。",
-      "maxTemperature": 28,
-      "minTemperature": 25
-    },
-    {
       "date": "20261208",
       "weekday": "星期二",
-      "description": "大致多雲，有幾陣驟雨。早晚部分地區能見度較低。日間短暫時間有陽光及炎熱。",
-      "maxTemperature": 28,
+      "description": "大致多雲，有幾陣驟雨。早晚局部地區能見度較低。日間部分時間天色明朗。",
+      "maxTemperature": 27,
       "minTemperature": 25
     },
     {
       "date": "20261209",
       "weekday": "星期三",
-      "description": "大致多雲，初時部分地區能見度較低。有幾陣驟雨，部分地區驟雨較多。氣溫逐漸下降。",
+      "description": "大致多雲，初時部分地區能見度較低。有幾陣驟雨，部分地區驟雨較多。稍後氣溫顯著下降。",
       "maxTemperature": 26,
       "minTemperature": 21
     },
     {
       "date": "20261210",
       "weekday": "星期四",
-      "description": "多雲，有幾陣雨。天氣清涼。",
+      "description": "天氣顯著轉涼。多雲，間中有雨。",
       "maxTemperature": 21,
       "minTemperature": 17
     },
     {
       "date": "20261211",
       "weekday": "星期五",
-      "description": "多雲，有幾陣雨。天氣清涼。",
-      "maxTemperature": 20,
-      "minTemperature": 17
+      "description": "天氣清涼。多雲，有幾陣雨，初時雨勢較為頻密。",
+      "maxTemperature": 19,
+      "minTemperature": 16
     },
     {
       "date": "20261212",
       "weekday": "星期六",
-      "description": "大致多雲，早上稍涼及有一兩陣雨。日間部分時間天色明朗。",
+      "description": "大致多雲，有一兩陣雨。早上稍涼。日間部分時間天色明朗。",
       "maxTemperature": 22,
       "minTemperature": 18
     },
     {
       "date": "20261213",
       "weekday": "星期日",
-      "description": "大致多雲，有一兩陣雨。日間短暫時間有陽光。",
-      "maxTemperature": 24,
+      "description": "大致多雲，有幾陣雨。日間部分時間天色明朗。晚上氣溫下降。",
+      "maxTemperature": 23,
       "minTemperature": 19
     },
     {
       "date": "20261214",
       "weekday": "星期一",
-      "description": "大致多雲，初時有一兩陣雨。日間部分時間天色明朗。晚上轉涼。",
+      "description": "天氣轉涼。大致多雲，初時有一兩陣雨。日間短暫時間有陽光。",
       "maxTemperature": 21,
-      "minTemperature": 17
+      "minTemperature": 16
     },
     {
       "date": "20261215",
       "weekday": "星期二",
-      "description": "大致多雲。早晚清涼。",
+      "description": "大致多雲，日間部分時間天色明朗。早晚清涼。",
       "maxTemperature": 19,
-      "minTemperature": 16
+      "minTemperature": 15
+    },
+    {
+      "date": "20261216",
+      "weekday": "星期三",
+      "description": "大致多雲，日間部分時間天色明朗。早晚清涼。",
+      "maxTemperature": 19,
+      "minTemperature": 15
     }
   ]
 }
