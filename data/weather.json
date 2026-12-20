@@ -1,21 +1,20 @@
 {
-  "fetchedAt": "2026-12-20T12:25:11.290Z",
+  "fetchedAt": "2026-12-20T21:39:33.825Z",
   "current": {
-    "temperature": 11,
-    "humidity": 63,
+    "temperature": 10,
+    "humidity": 71,
     "warnings": [
       "強烈季候風信號現正生效。",
       "霜凍警告現正生效。",
-      "火災危險警告為黃色，表示火災危險性頗高。",
       "寒冷天氣警告現正生效，天氣寒冷可能影響健康，市民應小心保暖。"
     ],
-    "hkoUpdateTime": "2026-12-20T20:02:00+08:00"
+    "hkoUpdateTime": "2026-12-21T05:02:00+08:00"
   },
   "forecast": [
     {
       "date": "20261221",
       "weekday": "星期一",
-      "description": "早上寒冷。大致天晴及乾燥。",
+      "description": "早上寒冷。大致天晴，日間乾燥。",
       "maxTemperature": 15,
       "minTemperature": 8
     },
