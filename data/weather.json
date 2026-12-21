@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-21T05:45:31.716Z",
+  "fetchedAt": "2026-12-21T15:31:03.571Z",
   "current": {
     "temperature": 15,
-    "humidity": 58,
+    "humidity": 70,
     "warnings": [
       "寒冷天氣警告現正生效，天氣寒冷可能影響健康，市民應小心保暖。"
     ],
-    "hkoUpdateTime": "2026-12-21T13:02:00+08:00"
+    "hkoUpdateTime": "2026-12-21T23:02:00+08:00"
   },
   "forecast": [
     {
