@@ -1,26 +1,17 @@
 {
-  "fetchedAt": "2026-12-22T00:40:05.286Z",
+  "fetchedAt": "2026-12-22T14:08:53.005Z",
   "current": {
-    "temperature": 15,
-    "humidity": 70,
-    "warnings": [
-      "寒冷天氣警告現正生效，天氣寒冷可能影響健康，市民應小心保暖。"
-    ],
-    "hkoUpdateTime": "2026-12-22T08:02:00+08:00"
+    "temperature": 19,
+    "humidity": 74,
+    "warnings": [],
+    "hkoUpdateTime": "2026-12-22T22:02:00+08:00"
   },
   "forecast": [
-    {
-      "date": "20261222",
-      "weekday": "星期二",
-      "description": "大致多雲。日間短暫時間有陽光。",
-      "maxTemperature": 20,
-      "minTemperature": 13
-    },
     {
       "date": "20261223",
       "weekday": "星期三",
       "description": "大致多雲，日間部分時間有陽光。",
-      "maxTemperature": 22,
+      "maxTemperature": 23,
       "minTemperature": 18
     },
     {
@@ -33,30 +24,30 @@
     {
       "date": "20261225",
       "weekday": "星期五",
-      "description": "大致多雲，有一兩陣微雨。日間部分時間天色明朗。氣溫逐漸下降。",
+      "description": "大致多雲，部分時間天色明朗。早晚有一兩陣微雨。稍後氣溫顯著下降。",
       "maxTemperature": 21,
-      "minTemperature": 15
+      "minTemperature": 14
     },
     {
       "date": "20261226",
       "weekday": "星期六",
-      "description": "大致多雲及乾燥。早晚寒冷，日間部分時間有陽光。",
+      "description": "早晚寒冷。初時有一兩陣微雨。漸轉天晴及乾燥。",
       "maxTemperature": 16,
       "minTemperature": 12
     },
     {
       "date": "20261227",
       "weekday": "星期日",
-      "description": "大致天晴及乾燥。早上寒冷。",
-      "maxTemperature": 17,
-      "minTemperature": 11
+      "description": "早上寒冷。天晴，日間非常乾燥。",
+      "maxTemperature": 16,
+      "minTemperature": 10
     },
     {
       "date": "20261228",
       "weekday": "星期一",
-      "description": "大致多雲，日間短暫時間有陽光及乾燥。",
-      "maxTemperature": 19,
-      "minTemperature": 14
+      "description": "大致多雲。早上相當清涼，日間短暫時間有陽光及乾燥。",
+      "maxTemperature": 18,
+      "minTemperature": 13
     },
     {
       "date": "20261229",
@@ -71,6 +62,13 @@
       "description": "大致多雲。初時有一兩陣微雨，日間短暫時間有陽光。",
       "maxTemperature": 21,
       "minTemperature": 17
+    },
+    {
+      "date": "20261231",
+      "weekday": "星期四",
+      "description": "大致多雲。日間部分時間有陽光。",
+      "maxTemperature": 21,
+      "minTemperature": 16
     }
   ]
 }
