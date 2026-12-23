@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-23T13:53:59.886Z",
+  "fetchedAt": "2026-12-23T23:01:08.648Z",
   "current": {
-    "temperature": 21,
-    "humidity": 75,
+    "temperature": 20,
+    "humidity": 83,
     "warnings": [],
-    "hkoUpdateTime": "2026-12-23T21:02:00+08:00"
+    "hkoUpdateTime": "2026-12-24T06:02:00+08:00"
   },
   "forecast": [
     {
       "date": "20261224",
       "weekday": "星期四",
-      "description": "大致天晴，早晚部分時間多雲。",
+      "description": "早晚部分時間多雲，日間大致天晴。",
       "maxTemperature": 23,
       "minTemperature": 19
     },
