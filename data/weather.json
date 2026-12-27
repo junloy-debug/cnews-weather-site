@@ -1,20 +1,20 @@
 {
-  "fetchedAt": "2026-12-27T13:25:26.922Z",
+  "fetchedAt": "2026-12-27T22:20:19.696Z",
   "current": {
     "temperature": 13,
-    "humidity": 34,
+    "humidity": 47,
     "warnings": [
       "霜凍警告現正生效。",
       "火災危險警告為紅色，表示火災危險性極高。",
       "寒冷天氣警告現正生效，天氣寒冷可能影響健康，市民應小心保暖。"
     ],
-    "hkoUpdateTime": "2026-12-27T21:02:00+08:00"
+    "hkoUpdateTime": "2026-12-28T06:02:00+08:00"
   },
   "forecast": [
     {
       "date": "20261228",
       "weekday": "星期一",
-      "description": "初時天晴，天氣寒冷及乾燥，漸轉多雲。",
+      "description": "早上寒冷。初時非常乾燥。大致多雲。日間部分時間有陽光。",
       "maxTemperature": 17,
       "minTemperature": 11
     },
