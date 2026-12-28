@@ -1,20 +1,18 @@
 {
-  "fetchedAt": "2026-12-28T06:43:55.484Z",
+  "fetchedAt": "2026-12-28T22:32:13.286Z",
   "current": {
-    "temperature": 17,
-    "humidity": 51,
-    "warnings": [
-      "火災危險警告為紅色，表示火災危險性極高。"
-    ],
-    "hkoUpdateTime": "2026-12-28T14:02:00+08:00"
+    "temperature": 15,
+    "humidity": 57,
+    "warnings": [],
+    "hkoUpdateTime": "2026-12-29T06:02:00+08:00"
   },
   "forecast": [
     {
       "date": "20261229",
       "weekday": "星期二",
-      "description": "短暫時間有陽光。早晚有一兩陣微雨。",
-      "maxTemperature": 20,
-      "minTemperature": 16
+      "description": "短暫時間有陽光。",
+      "maxTemperature": 21,
+      "minTemperature": 14
     },
     {
       "date": "20261230",
