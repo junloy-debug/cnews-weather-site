@@ -1,17 +1,19 @@
 {
-  "fetchedAt": "2026-12-31T06:30:19.519Z",
+  "fetchedAt": "2026-12-31T19:53:55.545Z",
   "current": {
-    "temperature": 23,
-    "humidity": 82,
-    "warnings": [],
-    "hkoUpdateTime": "2026-12-31T14:02:00+08:00"
+    "temperature": 19,
+    "humidity": 61,
+    "warnings": [
+      "天文台在上午3時45分發出強烈季候風信號。"
+    ],
+    "hkoUpdateTime": "2027-01-01T03:46:00+08:00"
   },
   "forecast": [
     {
       "date": "20270101",
       "weekday": "星期五",
       "description": "天氣顯著轉涼。大致多雲。初時有一兩陣微雨。日間部分時間天色明朗及乾燥。",
-      "maxTemperature": 20,
+      "maxTemperature": 21,
       "minTemperature": 16
     },
     {
