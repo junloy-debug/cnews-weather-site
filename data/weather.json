@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2027-01-01T07:00:22.094Z",
+  "fetchedAt": "2027-01-01T19:55:07.715Z",
   "current": {
-    "temperature": 17,
-    "humidity": 55,
+    "temperature": 16,
+    "humidity": 52,
     "warnings": [
       "火災危險警告為紅色，表示火災危險性極高。"
     ],
-    "hkoUpdateTime": "2027-01-01T14:02:00+08:00"
+    "hkoUpdateTime": "2027-01-02T03:02:00+08:00"
   },
   "forecast": [
     {
       "date": "20270102",
       "weekday": "星期六",
-      "description": "大致多雲。早晚相當清涼。日間短暫時間有陽光及乾燥。",
+      "description": "大致多雲及乾燥。早晚相當清涼。日間部分時間天色明朗。",
       "maxTemperature": 17,
       "minTemperature": 14
     },
@@ -40,14 +40,14 @@
     {
       "date": "20270106",
       "weekday": "星期三",
-      "description": "大致多雲。日間短暫時間有陽光。天氣轉冷。",
+      "description": "大致多雲。早晚相當清涼。日間短暫時間有陽光。",
       "maxTemperature": 17,
-      "minTemperature": 12
+      "minTemperature": 13
     },
     {
       "date": "20270107",
       "weekday": "星期四",
-      "description": "早晚寒冷。天晴。日間非常乾燥。",
+      "description": "天氣轉冷。天晴。日間非常乾燥。",
       "maxTemperature": 16,
       "minTemperature": 11
     },
